@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #0d6efd; /* Blue background */
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.profile-box {
+    background: rgba(207, 207, 210, 0.833);
+    width: 380px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.3);
+    position: relative;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Picture at the top-left inside box */
+.profile-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 10px;
+    object-fit: cover;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    border: 3px solid #0d6efd;
+}
+
+h2 {
+    margin-top: 130px; /* Push name down because of picture */
+    text-align: center;
+}
+
+.profile-box p {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+/* Footer style */
+footer {
+    margin-top: 50px;
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-top: 4px solid #0d6efd;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(40px);}
+    to {opacity: 1; transform: translateY(0);}
+}
